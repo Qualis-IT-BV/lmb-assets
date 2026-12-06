@@ -5,3 +5,6 @@
 overrides/
 cdn.jsdelivr.net/
 .devtools*
+
+# Local VS Code debug configuration
+.vscode/launch.json
